@@ -1,0 +1,7 @@
+Supporting prompts -
+
+1. do some changes in the application - 
+Create a home screen/landing page which will ask for candidates details like name age email and which domain they want to get interviewed and for which position they are applying. Provide dropdown selection for domain and job position which contains all different kinds of software development and testing roles. also give user option to select ho many questions they want to attend. also give the candidate options to select topics they want  to get interviewed. once every this is provided then user will be navigated to this current interview page.
+
+
+2.make this app flexible to work on mobile, tablet and desktop browser.
